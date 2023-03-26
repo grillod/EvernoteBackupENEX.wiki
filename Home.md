@@ -18,7 +18,7 @@
    https://evernote.com/blog/how-evernotes-xml-export-format-works/
 
 
-- This is an XML format that keeps a lot of things in base 64, which is fine but not usable as a real useful backup. 
+- ENEX is an XML format that keeps a lot of things in base 64, which is fine but not usable as a real useful backup. 
    I wanted a folder structure I could browse around in.
 
    Even the HTML export options in the Evernote client don’t create a real good way to do this. They seem to put everything in one large html file. I can’t really remember why it wasn’t sufficient for me but it wasn’t. 
