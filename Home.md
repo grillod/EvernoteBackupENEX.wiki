@@ -72,6 +72,7 @@
 # The Code:
 - It’s c# .net
 - In Form1.cs you can and should alter the constants to your liking 
+
    EnexFilePath is the constant to define the path of where the code should look to find ENEX files to parse. Note files parsed in this folder will be deleted after parsing. Feel free to comment that part out.
 
 
