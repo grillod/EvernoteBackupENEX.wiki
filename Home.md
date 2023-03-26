@@ -31,7 +31,9 @@
 
    For example, every note in the Quotes2 notebook needs the tag “ZZ_Quotes2”. This will be the cue the code needs to create a folder for the Quotes2 folder. All Notes with this tag will be stored under the Quotes2 Folder.
 
+
 ![image](https://user-images.githubusercontent.com/25037992/227804630-430334ac-e5f1-465d-a312-ed4d7563ae52.png)
+
 
    After everything is tagged appropriately, go into Evernote legacy, select a large amount of notes and export them to ENEX.
 
@@ -43,20 +45,27 @@
  
    Folder structure will be created under the default d:\MailBackups\EverNoteBackup folder. Every notebook tagged with ZZ_ will have a folder.
 
+
 ![image](https://user-images.githubusercontent.com/25037992/227804678-bd214b85-15a3-4599-af48-334fa7ad8d69.png)
 
+
    Every folder will have other folders ~named for each note in the notebook.
+
 
 ![image](https://user-images.githubusercontent.com/25037992/227804703-a4767760-356e-4226-91ac-9ac75ab11740.png)
 
 
    Each note folder will contain html of the body of the note. And other files for every file attached to the note.
 
+
 ![image](https://user-images.githubusercontent.com/25037992/227804719-3445d641-78e6-4e50-92be-f5d659d99400.png)
+
 
    The .html file with the note name will contain the body of the note. It will look something like below. The body of the note followed by an attachments section listing each attachment.
 
+
 ![image](https://user-images.githubusercontent.com/25037992/227804735-f3968877-1e35-4cfc-9386-5b5bcbf60497.png)
+
 
 
 
