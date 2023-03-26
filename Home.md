@@ -40,13 +40,16 @@
    You may want to do this in chunks of 1000 notes. More or less depending on how fast the code runs.
  
    Folder structure will be created under the default d:\MailBackups\EverNoteBackup folder. Every notebook tagged with ZZ_ will have a folder.
+
 ![image](https://user-images.githubusercontent.com/25037992/227804678-bd214b85-15a3-4599-af48-334fa7ad8d69.png)
 
    Every folder will have other folders ~named for each note in the notebook.
+
 ![image](https://user-images.githubusercontent.com/25037992/227804703-a4767760-356e-4226-91ac-9ac75ab11740.png)
 
 
    Each note folder will contain html of the body of the note. And other files for every file attached to the note.
+
 ![image](https://user-images.githubusercontent.com/25037992/227804719-3445d641-78e6-4e50-92be-f5d659d99400.png)
 
    The .html file with the note name will contain the body of the note. It will look something like below. The body of the note followed by an attachments section listing each attachment.
