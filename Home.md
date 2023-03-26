@@ -37,7 +37,7 @@
    
    Start the app and press the only button there is.
    
-   You may want to do c-e in chunks of 1000 notes.
+   You may want to do this in chunks of 1000 notes. More or less depending on how fast the code runs.
  
    Folder structure will be created under the default d:\MailBackups\EverNoteBackup folder. Every notebook tagged with ZZ_ will have a folder.
 ![image](https://user-images.githubusercontent.com/25037992/227804678-bd214b85-15a3-4599-af48-334fa7ad8d69.png)
